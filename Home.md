@@ -1,1 +1,2 @@
-Welcome to the myseed wiki!
+1. [Ideas]()
+
